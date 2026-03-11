@@ -14,7 +14,7 @@ const skills = [
   {
     category: "Tools & Others",
     icon: "🛠️",
-    items: ["Git", "GitHub", "Web3.js", "OpenAI API", "YouTube API"],
+    items: ["Git", "GitHub", "Web3.js", "OpenAI API", "Kafka", "Redis","PostgreSQL","MySQL","Postman"],
   },
 ]
 
